@@ -45,7 +45,6 @@ export default function AboutYouPage() {
                 >
                     🎧 Klik dong
                 </a>
-                <br />
                 <a href="/wish" style={{
                     display: 'inline-block',
                     marginTop: 20,
