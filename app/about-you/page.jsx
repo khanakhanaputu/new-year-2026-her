@@ -55,7 +55,7 @@ export default function AboutYouPage() {
                     borderRadius: 6,
                     marginLeft: '5px'
                 }}>Next</a>
-                <p className="mt-10">hehe :</p>
+                <p className="mt-2 font-bold text-3xl">hehe :</p>
                 <p><a className="underline" href="https://youtu.be/nneH6vs3ah8?si=-KG0UGz3ZxuGCMLI">Lagu yang bikin aku semangat</a> | <a className="underline" href="https://github.com/khanakhanaputu/new-year-2026-her">Akses Kode</a> | <span className="font-black italic">Chat dong hehe</span></p>
             </div>
         </main>
