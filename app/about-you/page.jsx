@@ -2,7 +2,7 @@ export default function AboutYouPage() {
     return (
         <main
             style={{
-                minHeight: '100vh',
+                minHeight: '100dvh',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
@@ -45,7 +45,17 @@ export default function AboutYouPage() {
                 >
                     🎧 Klik dong
                 </a>
-
+                <br />
+                <a href="/wish" style={{
+                    display: 'inline-block',
+                    marginTop: 20,
+                    padding: '10px 16px',
+                    backgroundColor: '#000',
+                    color: '#fff',
+                    textDecoration: 'none',
+                    borderRadius: 6,
+                    marginLeft: '5px'
+                }}>Next</a>
                 <p className="mt-10">hehe :</p>
                 <p><a className="underline" href="https://youtu.be/nneH6vs3ah8?si=-KG0UGz3ZxuGCMLI">Lagu yang bikin aku semangat</a> | <a className="underline" href="https://github.com/khanakhanaputu/new-year-2026-her">Akses Kode</a> | <span className="font-black italic">Chat dong hehe</span></p>
             </div>
